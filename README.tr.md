@@ -8,7 +8,7 @@ MATLAB R2023b, Deep Learning Toolbox ve Image Processing Toolbox. Tüm eğitimle
 
 ## Veri
 
-[PetImages](https://www.microsoft.com/en-us/download/details.aspx?id=54765) (Microsoft kedi-köpek veri seti, iki sınıf: `Cat` ve `Dog`). Veri seti **dahil değil**; indirip `PetImages` klasörünü betiklerin yanına koyun.
+[PetImages](https://www.microsoft.com/en-us/download/details.aspx?id=54765) (Microsoft kedi-köpek veri seti, iki sınıf, Cat ve Dog, her sınıfta yaklaşık 12.500 görsel). Veri seti **dahil değil**; indirip `PetImages` klasörünü betiklerin yanına koyun.
 
 Ön işleme:
 - okunamayan görseller `imread` ile tespit edilip çıkarıldı
