@@ -2,7 +2,7 @@
 
 # Cat vs Dog Classification in MATLAB: AlexNet, SqueezeNet and ANN
 
-Course project for Deep Learning (Bitlis Eren University, spring 2025). It compares **transfer learning** with AlexNet and SqueezeNet against a plain fully connected network (`patternnet`) on the PetImages cats-and-dogs dataset, and includes a small MATLAB GUI that classifies a chosen image with the AlexNet model.
+Course project for Deep Learning. It compares **transfer learning** with AlexNet and SqueezeNet against a plain fully connected network (`patternnet`) on the PetImages cats-and-dogs dataset, and includes a small MATLAB GUI that classifies a chosen image with the AlexNet model.
 
 MATLAB R2023b, Deep Learning Toolbox and Image Processing Toolbox. All training ran on a single CPU (no GPU).
 
