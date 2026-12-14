@@ -2,7 +2,7 @@
 
 # MATLAB ile Kedi-Köpek Sınıflandırma: AlexNet, SqueezeNet ve ANN
 
-Derin Öğrenme dersi projesi (Bitlis Eren Üniversitesi, 2025 bahar). AlexNet ve SqueezeNet ile **transfer öğrenmeyi**, düz bir tam bağlantılı ağ (`patternnet`) ile PetImages kedi-köpek veri setinde karşılaştırır. Ayrıca seçilen bir görseli AlexNet modeliyle sınıflandıran küçük bir MATLAB arayüzü içerir.
+Derin Öğrenme dersi projesi. AlexNet ve SqueezeNet ile **transfer öğrenmeyi**, düz bir tam bağlantılı ağ (`patternnet`) ile PetImages kedi-köpek veri setinde karşılaştırır. Ayrıca seçilen bir görseli AlexNet modeliyle sınıflandıran küçük bir MATLAB arayüzü içerir.
 
 MATLAB R2023b, Deep Learning Toolbox ve Image Processing Toolbox. Tüm eğitimler tek CPU üzerinde yapıldı (GPU yok).
 
