@@ -8,7 +8,7 @@ MATLAB R2023b, Deep Learning Toolbox and Image Processing Toolbox. All training 
 
 ## Data
 
-[PetImages](https://www.microsoft.com/en-us/download/details.aspx?id=54765) (Microsoft cats and dogs, two classes: `Cat` and `Dog`). The dataset is **not included**; download it and put the `PetImages` folder next to the scripts.
+[PetImages](https://www.microsoft.com/en-us/download/details.aspx?id=54765) (Microsoft cats and dogs, two classes, CatandDog, with about 12,500 images each). The dataset is **not included**; download it and put the `PetImages` folder next to the scripts.
 
 Preprocessing:
 - unreadable images were detected with `imread` and removed
